@@ -1,0 +1,4 @@
+spec_version: 1.0
+environment:
+  name: log-triage-env
+  description: "Agent must analyze server logs and identify anomalous or malicious behavior across varying difficulty levels."
